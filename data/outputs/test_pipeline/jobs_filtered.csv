@@ -1,0 +1,6 @@
+rank,title,company_name,location,province,employment_type,remote_type,salary_min_monthly,salary_max_monthly,salary_raw,overall_rank_score,autonomy_score,customer_contact_score,scam_risk_score,language,source,posting_date,scrape_date,url
+1,Magazijnmedewerker,Logistics BV,"Amsterdam, Noord-Holland",noord-holland,fulltime,unknown,2800.0,3400.0,,46.65,0.0,0.0,15.0,nl,indeed_nl,2026-04-08,2026-04-08,https://example.com/job/10
+2,Magazijnmedewerker,Logistics BV,"Amsterdam, Noord-Holland",noord-holland,fulltime,unknown,2800.0,3400.0,,46.65,0.0,0.0,15.0,nl,indeed_nl,2026-04-08,2026-04-08,https://example.com/job/11
+3,Magazijnmedewerker,Logistics BV,"Amsterdam, Noord-Holland",noord-holland,fulltime,unknown,2800.0,3400.0,,46.65,0.0,0.0,15.0,nl,indeed_nl,2026-04-08,2026-04-08,https://example.com/job/12
+4,Magazijnmedewerker,Logistics BV,"Amsterdam, Noord-Holland",noord-holland,fulltime,unknown,2800.0,3400.0,,46.65,0.0,0.0,15.0,nl,indeed_nl,2026-04-08,2026-04-08,https://example.com/job/13
+5,Magazijnmedewerker,Logistics BV,"Amsterdam, Noord-Holland",noord-holland,fulltime,unknown,2800.0,3400.0,,46.65,0.0,0.0,15.0,nl,indeed_nl,2026-04-08,2026-04-08,https://example.com/job/14
