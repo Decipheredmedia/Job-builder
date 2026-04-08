@@ -1,0 +1,16 @@
+{
+  "generated_at": "2026-04-08T16:12:04.190728+00:00",
+  "summary": {
+    "total_jobs": 0,
+    "accepted_jobs": 0,
+    "rejected_jobs": 0,
+    "acceptance_rate": 0.0,
+    "jobs_with_salary": 0,
+    "avg_salary_midpoint": null,
+    "avg_rank_score": 0.0,
+    "high_scam_risk_count": 0
+  },
+  "sources": {},
+  "top_rejection_reasons": [],
+  "scam_flag_frequency": []
+}

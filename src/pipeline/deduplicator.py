@@ -133,4 +133,4 @@ class JobDeduplicator:
         """Return an MD5 hash of the sorted URLs in *cluster*."""
         sorted_urls = sorted(job.url for job in cluster)
         raw = "|".join(sorted_urls).encode("utf-8")
-        return hashlib.md5(raw).hexdigest()  # noqa: S324 — used for dedup ID, not security
+        return hashlib.sha256(raw).hexdigest()[:32]  # truncated to 32 chars; not used for security
