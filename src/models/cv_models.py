@@ -3,7 +3,7 @@ Models for CV generation output.
 """
 from __future__ import annotations
 
-from datetime import datetime
+from datetime import datetime, timezone
 from typing import Optional
 
 from pydantic import BaseModel, Field
@@ -21,7 +21,7 @@ class TailoredCV(BaseModel):
 
     job_id: str
     profile_name: str
-    generated_at: datetime = Field(default_factory=datetime.utcnow)
+    generated_at: datetime = Field(default_factory=lambda: datetime.now(timezone.utc))
     sections: list[CVSection] = Field(default_factory=list)
     matched_keywords: list[str] = Field(default_factory=list)
     format: str = "markdown"  # "markdown" | "html" | "docx"
@@ -33,7 +33,7 @@ class CoverLetter(BaseModel):
     job_id: str
     company_name: Optional[str] = None
     job_title: str
-    generated_at: datetime = Field(default_factory=datetime.utcnow)
+    generated_at: datetime = Field(default_factory=lambda: datetime.now(timezone.utc))
     language: str = "nl"  # "nl" | "en"
     subject: str = ""
     body: str = ""
