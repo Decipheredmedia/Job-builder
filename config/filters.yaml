@@ -1,0 +1,176 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# Job Hunter NL — Filter Configuration
+# ─────────────────────────────────────────────────────────────────────────────
+
+# Salary ──────────────────────────────────────────────────────────────────────
+minimum_salary: 2500
+salary_missing_behavior: "keep_low_rank"  # "reject" | "keep_low_rank"
+hourly_to_monthly_hours: 160
+
+# Employment ──────────────────────────────────────────────────────────────────
+accepted_employment_types:
+  - "fulltime"
+  - "full-time"
+  - "voltijd"
+  - "40 uur"
+
+# Location ────────────────────────────────────────────────────────────────────
+locations:
+  - "Nederland"
+  - "Netherlands"
+language_preference: "auto"  # "nl" | "en" | "auto"
+
+# Scoring thresholds ──────────────────────────────────────────────────────────
+max_scam_score: 60
+max_customer_contact_score: 40
+min_autonomy_score: 20
+
+# Preferred keywords (boost relevance) ────────────────────────────────────────
+preferred_keywords:
+  - "magazijnmedewerker"
+  - "orderpicker"
+  - "productiemedewerker"
+  - "logistiek medewerker"
+  - "assemblagemedewerker"
+  - "inpakmedewerker"
+  - "backoffice medewerker"
+  - "administratief medewerker"
+  - "warehouse operator"
+  - "reachtruckchauffeur"
+  - "heftruckchauffeur"
+  - "vrachtwagenchauffeur"
+  - "productie operator"
+  - "machine operator"
+  - "CNC operator"
+  - "facility technician"
+  - "data entry"
+  - "document processing"
+  - "archiving"
+  - "fulfillment"
+  - "distribution center"
+  - "quality control"
+  - "inspection"
+  - "sorting"
+  - "nachtdienst"
+  - "forklift operator"
+
+# Hard exclude keywords ───────────────────────────────────────────────────────
+excluded_keywords:
+  - "klantenservice"
+  - "customer service"
+  - "klantcontact"
+  - "hospitality"
+  - "verkoop"
+  - "sales"
+  - "retail"
+  - "bediening"
+  - "front office"
+  - "receptie"
+  - "receptionist"
+  - "callcenter"
+  - "call center"
+  - "host"
+  - "hostess"
+  - "cashier"
+  - "waiter"
+  - "commission"
+  - "MLM"
+  - "earn huge income"
+
+# Customer contact scoring weights (keyword → weight 0-100) ───────────────────
+customer_contact_keywords:
+  klantenservice: 90
+  "customer service": 90
+  klantcontact: 85
+  hospitality: 85
+  verkoop: 80
+  sales: 80
+  retail: 80
+  bediening: 85
+  "front office": 75
+  receptie: 80
+  receptionist: 80
+  callcenter: 90
+  "call center": 90
+  host: 70
+  cashier: 85
+  waiter: 85
+  "serve guests": 85
+  "public-facing": 80
+  communicatief: 30
+  teamwork: 15
+  "contact met collega's": 10
+  overleg: 10
+  klantgericht: 40
+
+# Autonomy scoring keywords (keyword → weight 0-100) ─────────────────────────
+autonomy_keywords:
+  "zelfstandig werken": 90
+  "eigen planning": 85
+  "minimal supervision": 90
+  autonomous: 90
+  "flexibele werktijden": 80
+  thuiswerken: 75
+  "hybride werken": 70
+  "eigen tempo": 80
+  resultaatgericht: 60
+  "geen micromanagement": 95
+  onafhankelijk: 85
+  remote: 70
+  nachtdienst: 50
+  "alleen werken": 80
+  solo: 75
+
+# Autonomy negative signals (keyword → weight to subtract) ────────────────────
+autonomy_negative_keywords:
+  "strikt schema": 30
+  "constant toezicht": 40
+  targets: 20
+  "KPI-driven": 15
+  "open kantoor verplichting": 25
+
+# Ranking weights (must sum to 1.0) ───────────────────────────────────────────
+ranking_weights:
+  salary: 0.25
+  autonomy_score: 0.20
+  low_customer_contact: 0.15
+  location_match: 0.10
+  data_completeness: 0.08
+  source_reliability: 0.07
+  relevance: 0.08
+  freshness: 0.05
+  low_scam_risk: 0.02
+
+# Source reliability scores (0–1) ─────────────────────────────────────────────
+source_reliability:
+  indeed_nl: 0.85
+  nationale_vacaturebank: 0.90
+  jobbird: 0.80
+  werk_nl: 0.95
+  linkedin_jobs: 0.75
+
+# Source enable flags ─────────────────────────────────────────────────────────
+sources:
+  indeed_nl: true
+  nationale_vacaturebank: true
+  jobbird: true
+  werk_nl: true
+  linkedin_jobs: false  # Optional, fragile
+
+# Rate limiting (seconds) ─────────────────────────────────────────────────────
+rate_limit:
+  indeed_nl:
+    min_delay: 2.0
+    max_delay: 5.0
+  nationale_vacaturebank:
+    min_delay: 1.5
+    max_delay: 4.0
+  jobbird:
+    min_delay: 1.5
+    max_delay: 4.0
+  werk_nl:
+    min_delay: 1.0
+    max_delay: 3.0
+  linkedin_jobs:
+    min_delay: 3.0
+    max_delay: 7.0
