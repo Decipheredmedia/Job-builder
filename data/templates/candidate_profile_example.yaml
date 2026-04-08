@@ -1,0 +1,108 @@
+full_name: "Jan de Vries"
+phone: "+31 6 12345678"
+email: "jan.devries@email.nl"
+city: "Rotterdam"
+linkedin: "linkedin.com/in/jandevries"
+summary: >
+  Ervaren magazijnmedewerker en reachtruckchauffeur met 8 jaar ervaring in logistiek en distributie.
+  Sterk in zelfstandig werken, nauwkeurig en betrouwbaar onder tijdsdruk.
+  Gecertificeerd voor heftruck en reachtruck (VCA, TCVT). Aantoonbare staat van dienst
+  in het verwerken van hoge ordervolumes met een nauwkeurigheid van boven de 99%.
+  Flexibel inzetbaar in dag-, avond- en nachtdiensten.
+
+work_experience:
+  - job_title: "Senior Magazijnmedewerker / Reachtruckchauffeur"
+    company: "DHL Supply Chain B.V."
+    start_date: "2020-01"
+    end_date: null
+    description:
+      - "Zelfstandig beheer van inbound/outbound goederenstromen in DC van 15.000 m²"
+      - "Reachtruck en heftruck bediening voor opslag op hoogte tot 12 meter"
+      - "Voorraadbeheer via WMS systeem (SAP Warehouse Management)"
+      - "Verwerking van 300-500 orderpicklijnen per dienst met 99.2% nauwkeurigheid"
+      - "Begeleiding van 3 nieuwe medewerkers tijdens inwerktijd"
+    achievements:
+      - "Bijgedragen aan 15% reductie in pickfouten door implementatie dubbele verificatie"
+      - "Beste medewerker Q3 2022 op afdeling outbound"
+
+  - job_title: "Orderpicker / Inpakmedewerker"
+    company: "Bol.com Fulfillment Center"
+    start_date: "2017-06"
+    end_date: "2019-12"
+    description:
+      - "Orderpicking via voice-picking systeem, 120-180 orders/uur"
+      - "Inpakken en klaarmaken van pakketten voor verzending"
+      - "Kwaliteitscontrole inkomende goederen"
+      - "Nachtdiensten gedraaid (22:00-06:00)"
+    achievements:
+      - "Consequent boven de productienorm gepresteerd gedurende piekperiodes"
+
+education:
+  - degree: "MBO niveau 3 — Logistiek Medewerker"
+    institution: "ROC Albeda Rotterdam"
+    field_of_study: "Logistiek en Supply Chain"
+    end_year: 2017
+
+skills:
+  - "Reachtruck (gecertificeerd)"
+  - "Heftruck (gecertificeerd, VCA)"
+  - "SAP WMS"
+  - "Voice-picking"
+  - "FIFO/FEFO voorraadbeheer"
+  - "Orderpicking"
+  - "Kwaliteitscontrole"
+  - "Zelfstandig werken"
+  - "Nachtdiensten"
+  - "Microsoft Office (basis)"
+
+languages:
+  - name: "Nederlands"
+    level: "Moedertaal"
+  - name: "Engels"
+    level: "B1 - Werkbaar"
+  - name: "Duits"
+    level: "A2 - Basis"
+
+certifications:
+  - name: "VCA Basis"
+    issuer: "Bureau Veritas"
+    year: 2021
+  - name: "Reachtruck certificaat"
+    issuer: "TCVT"
+    year: 2020
+  - name: "Heftruck certificaat"
+    issuer: "TCVT"
+    year: 2019
+
+target_roles:
+  - "magazijnmedewerker"
+  - "reachtruckchauffeur"
+  - "heftruckchauffeur"
+  - "orderpicker"
+  - "logistiek medewerker"
+  - "productiemedewerker"
+  - "warehouse operator"
+
+avoid_roles:
+  - "klantenservice"
+  - "verkoop"
+  - "receptie"
+  - "callcenter"
+  - "sales"
+
+strengths:
+  - "Zelfstandig en betrouwbaar"
+  - "Hoge nauwkeurigheid onder tijdsdruk"
+  - "Snel inwerken in nieuwe omgevingen"
+  - "Fysiek fit en flexibel met diensten"
+  - "Structureel en georganiseerd"
+
+preferred_locations:
+  - "Rotterdam"
+  - "Barendrecht"
+  - "Ridderkerk"
+  - "Schiedam"
+  - "Zuid-Holland"
+
+minimum_salary: 2800.0
+notes: "Beschikbaar voor dag-, avond- en nachtdiensten. Geen weekenden tenzij goed betaald."
